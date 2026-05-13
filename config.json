@@ -1,0 +1,44 @@
+{
+  "product": {
+    "url": "https://store.dji.com/cn/product/osmo-pocket-4?vid=218422",
+    "vid": "218422",
+    "ean": "6937224133082",
+    "name": "Osmo Pocket 4 标准套装",
+    "max_price": 2999
+  },
+  "schedule": {
+    "target_time": "11:00",
+    "monitor_before_seconds": 300,
+    "poll_interval_seconds": 3
+  },
+  "accounts": [
+    {
+      "name": "账号1",
+      "phone": "",
+      "password": "",
+      "proxy": null
+    }
+  ],
+  "address": {
+    "name": "",
+    "phone": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "detail": ""
+  },
+  "auto_pay": {
+    "enabled": false,
+    "method": "alipay",
+    "password": ""
+  },
+  "notification": {
+    "server_chan_key": "",
+    "desktop_enabled": true,
+    "desktop_sound": true
+  },
+  "proxy": {
+    "enabled": false,
+    "proxy_list": []
+  }
+}
