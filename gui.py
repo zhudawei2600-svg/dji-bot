@@ -61,19 +61,19 @@ class MonitorThread(threading.Thread):
 
             monitor.set_on_stock_callback(callback)
 
-            self.on_log("监控线程启动", "monitor")
+            self.on_log("监控线程启动")
             while not self._stop_event.is_set():
                 s = monitor.check_stock()
                 code = s.get("code", "unknown")
                 self.on_status(s)
                 if monitor.is_available():
-                    self.on_log(f"检测到库存! 状态: {code}", "monitor")
+                    self.on_log(f"[monitor] 检测到库存! 状态: {code}")
                     callback(s)
                     break
                 if self._stop_event.wait(monitor.poll_interval + 0.5):
                     break
         except Exception as e:
-            self.on_log(f"监控出错: {e}", "error")
+            self.on_log(f"[error] 监控出错: {e}")
 
 
 # ---- Main GUI Application ----
