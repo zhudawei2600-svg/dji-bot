@@ -20,12 +20,12 @@
     }
   ],
   "address": {
-    "name": "",
-    "phone": "",
-    "province": "",
-    "city": "",
-    "district": "",
-    "detail": ""
+    "name": "朱大伟",
+    "phone": "18652065871",
+    "province": "江苏",
+    "city": "南京",
+    "district": "江宁",
+    "detail": "谷里街道碧桂园逸谷"
   },
   "auto_pay": {
     "enabled": false,
