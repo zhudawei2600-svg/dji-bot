@@ -3,6 +3,7 @@ import json
 import logging
 import threading
 import urllib.request
+import urllib.parse
 from pathlib import Path
 
 logger = logging.getLogger("notifier")
@@ -87,6 +88,19 @@ def play_alert_sound():
         winsound.PlaySound("SystemExclamation", winsound.SND_ALIAS)
     except Exception:
         pass
+
+
+# Public wrappers for GUI
+
+
+def notify_desktop(title: str, message: str):
+    """Send desktop notification (public API for GUI)."""
+    _notify_desktop(title, message)
+
+
+def notify_server_chan(key: str, title: str, message: str):
+    """Send Server酱 notification (public API for GUI)."""
+    _notify_serverchan(key, title, message)
 
 
 if __name__ == "__main__":
